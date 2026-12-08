@@ -1,4 +1,4 @@
-<img width="272" height="211" alt="image" src="https://github.com/user-attachments/assets/83fbafd7-d24e-49de-9a2b-925d8b3e134f" />
+<img width="816" height="633" alt="image" src="https://github.com/user-attachments/assets/83fbafd7-d24e-49de-9a2b-925d8b3e134f" />
 
 # To Subscribe Or Not to Subscribe: Predicting Customer Responses to Bank Marketing Campaigns
 
