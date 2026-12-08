@@ -1,6 +1,6 @@
 # Banking on a Yes: Predicting Customer Responses to Bank Marketing Campaigns
 
-Pragyaa Banerjee and Haruka Zambeck | DATA 3461 – Machine Learning | University of Texas at Arlington
+Pragyaa Banerjee and Haruka Zambeck | DATA 3461 Machine Learning | University of Texas at Arlington
 
 ## Overview
 We predict term deposit subscriptions using customer characteristics and marketing interactions. We compare a majority-class baseline, Logistic Regression, weighted Logistic Regression, Random Forest and weighted XGBoost. We also explore permutation importance and K-means customer segmentation.
