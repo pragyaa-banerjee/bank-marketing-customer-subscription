@@ -1,4 +1,6 @@
-# Banking on a Yes: Predicting Customer Responses to Bank Marketing Campaigns
+<img width="272" height="211" alt="image" src="https://github.com/user-attachments/assets/83fbafd7-d24e-49de-9a2b-925d8b3e134f" />
+
+# To Subscribe Or Not to Subscribe: Predicting Customer Responses to Bank Marketing Campaigns
 
 Pragyaa Banerjee and Haruka Zambeck | DATA 3461 Machine Learning | University of Texas at Arlington
 
